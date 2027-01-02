@@ -43,6 +43,7 @@
 | [0027-remove-element](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0027-remove-element) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0035-search-insert-position) |
+| [0054-spiral-matrix](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -274,4 +275,12 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0054-spiral-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/sharayukhalokar-design/Leetcode/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
